@@ -124,6 +124,18 @@ All fonts are local files under `assets/fonts/`. Do not replace them with a CDN 
 
 ---
 
+## 6a. Google discoverability
+
+The site is public, but Google does not index a new page instantly. `robots.txt`, `sitemap.xml` and a canonical URL are included to help. To request indexing:
+
+1. Open Google Search Console and add a URL prefix property: `https://zeditya.github.io/portfolio_01/`.
+2. Verify ownership with the HTML file method: download the file Google gives you, commit it to this repo root, push, then click Verify.
+3. Submit `https://zeditya.github.io/portfolio_01/sitemap.xml` under Sitemaps.
+4. Paste the homepage URL into the URL inspection bar and click Request indexing.
+5. Check later with `site:zeditya.github.io/portfolio_01` in Google.
+
+Indexing can take days or weeks. Linking the live site from the GitHub profile README or LinkedIn will help Google discover it sooner.
+
 ## 7. Next steps if this continues
 
 1. **Deployment is done.** The site is live at `https://zeditya.github.io/portfolio_01/` from the `main` branch, root folder. If the repo is moved, re-enable Pages under Settings → Pages and check the live URL on a phone.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeditya.github.io/portfolio_01/sitemap.xml
